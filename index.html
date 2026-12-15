@@ -144,7 +144,7 @@ $("wl").textContent=`With hearts full of love and families by our sides we cordi
 $("hd").textContent=D.toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
 if(CFG.venue)$("hv").textContent=CFG.venue;else $("hv").remove();
 $("ev").innerHTML=CFG.events.map(e=>`<div class="card"><h3>${e[0]}</h3><div>${e[1]}</div><div class="small">${e[2]}</div></div>`).join("");
-$("vn").textContent=CFG.venue||"Venue - Sadar Majgaon path Bylane 5";$("va").textContent=CFG.address;
+$("vn").textContent=CFG.venue||"Venue - Sadar Majgaon path Bylane 5 Jorhat";$("va").textContent=CFG.address;
 const q=CFG.pin;
 $("map").src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d423.41502314511916!2d94.22460468920637!3d26.723739834303426!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sin!4v1797259046893!5m2!1sen!2sin";
 $("open-map").href="https://www.google.com/maps/search/?api=1&query="+q;
