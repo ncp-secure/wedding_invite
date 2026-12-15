@@ -165,10 +165,10 @@ $("mus").onclick=()=>music(!on);
 function shower(){
  
   const box=$("petals"),E=["🌸","🌺","🌼","🌷","🏵️"]; //U+1f3f5
-  for(let i=0;i<60;i++){const p=document.createElement("span");p.textContent=E[i%E.length];
-    p.style.cssText=`left:${Math.random()*100}%;font-size:${16+Math.random()*16}px;--dx:${(Math.random()-.5)*160}px;--r:${(Math.random()-.5)*900}deg;animation-duration:${4+Math.random()*3.5}s;animation-delay:${Math.random()*2.6}s`;
+  for(let i=0;i<100;i++){const p=document.createElement("span");p.textContent=E[i%E.length];
+    p.style.cssText=`left:${Math.random()*100}%;font-size:${16+Math.random()*16}px;--dx:${(Math.random()-.5)*160}px;--r:${(Math.random()-.5)*900}deg;animation-duration:${6+Math.random()*5}s;animation-delay:${Math.random()*8}s`;
     box.appendChild(p)}
-  setTimeout(()=>{box.innerHTML=""},10500);
+  setTimeout(()=>{box.innerHTML=""},20000);
 }
 $("open").onclick=()=>{$("cover").classList.add("gone");music(true);shower()};
 </script>
