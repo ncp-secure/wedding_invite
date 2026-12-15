@@ -146,7 +146,7 @@ if(CFG.venue)$("hv").textContent=CFG.venue;else $("hv").remove();
 $("ev").innerHTML=CFG.events.map(e=>`<div class="card"><h3>${e[0]}</h3><div>${e[1]}</div><div class="small">${e[2]}</div></div>`).join("");
 $("vn").textContent=CFG.venue||"Venue - Sadar Majgaon path Bylane 5 Jorhat";$("va").textContent=CFG.address;
 const q=CFG.pin;
-$("map").src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d423.41502314511916!2d94.22460468920637!3d26.723739834303426!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sin!4v1797259046893!5m2!1sen!2sin";
+$("map").src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d251.76429603002074!2d94.22468363251552!3d26.72364176000134!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3746e805725283d7%3A0xfb35ef73503bdb3d!2sSadar%2C%20Maz%20Gaon%2C%20Jorhat%2C%20Chekonidhara%2C%20Assam%20785008!5e1!3m2!1sen!2sin!4v1797325086493!5m2!1sen!2sin";
 $("open-map").href="https://www.google.com/maps/search/?api=1&query="+q;
 $("dir").href="https://www.google.com/maps/dir/?api=1&destination="+q;
 function tick(){
