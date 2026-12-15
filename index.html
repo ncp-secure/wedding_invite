@@ -55,9 +55,9 @@ input[type=text],input[type=number],textarea{width:100%;padding:12px;border-radi
 #petals span{position:absolute;top:-10vh;line-height:1;animation:fall linear both;will-change:transform}
 @keyframes fall{to{transform:translate(var(--dx),120vh) rotate(var(--r))}}
 @media (min-aspect-ratio:1/1){#cover,.hero{background-size:auto 100%}}
-@media (prefers-reduced-motion:reduce){#petals{display:none}html{scroll-behavior:auto}#cover{transition:none}}
+@media (prefers-reduced-motion:reduce)html{scroll-behavior:auto}#cover{transition:none}}
 @media (min-aspect-ratio:1/1){#cover,.hero{background-size:auto 100%}}
-@media (prefers-reduced-motion:reduce){#petals{display:none}html{scroll-behavior:auto}#cover{transition:none}}
+@media (prefers-reduced-motion:reduce)html{scroll-behavior:auto}#cover{transition:none}}
 /* Bold and noticeably larger typography */
 body, body * {
   font-weight: 700 !important;
@@ -163,7 +163,7 @@ let on=false;const song=$("song");
 function music(x){on=x;$("mus").setAttribute("aria-pressed",x);$("mus").textContent=x?"♪":"🔇";if(x){song.play().catch(()=>{on=false;$("mus").textContent="🔇"})}else song.pause()}
 $("mus").onclick=()=>music(!on);
 function shower(){
-  if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+ 
   const box=$("petals"),E=["🌸","🌺","🌼","🌷","🏵️"]; //U+1f3f5
   for(let i=0;i<60;i++){const p=document.createElement("span");p.textContent=E[i%E.length];
     p.style.cssText=`left:${Math.random()*100}%;font-size:${16+Math.random()*16}px;--dx:${(Math.random()-.5)*160}px;--r:${(Math.random()-.5)*900}deg;animation-duration:${4+Math.random()*3.5}s;animation-delay:${Math.random()*2.6}s`;
